@@ -121,8 +121,10 @@ nbproject
 /config/mssqlconfig.js
 /www/
 /kongadata/
-/certs/
+/certs/*
+!/certs/README.md
 /.env
 .env
+!.env_example
 /seeds/
 /seeds/
