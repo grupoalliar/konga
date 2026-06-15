@@ -38,14 +38,14 @@
     "mkdirp": "^0.5.5",
     "moment": "^2.25.1",
     "node-cron": "^1.2.1",
-    "node-sass": "^4.13.1",
+    "node-sass": "^9.0.0",
     "nodemailer": "^4.7.0",
-    "nodemailer-mailgun-transport": "^1.4.0",
+    "nodemailer-mailgun-transport": "^2.1.5",
     "passport": "0.3.0",
     "passport-ldapauth": "^2.1.4",
     "passport-local": "1.0.0",
     "rc": "^1.2.8",
-    "sails": "~0.12.14",
+    "sails": "~1.5.18",
     "sails-disk": "^0.10.10",
     "sails-mongo": "^0.12.3",
     "sails-mysql": "^0.11.5",
@@ -61,7 +61,7 @@
     "chai": "3.4.0",
     "mocha": "^5.2.0",
     "should": "7.1.1",
-    "supertest": "1.1.0"
+    "supertest": "7.2.2"
   },
   "scripts": {
     "postinstall": "bower --allow-root install",
